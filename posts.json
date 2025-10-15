@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "welcome-to-root-render",
+    "title": "Welcome to Root & Render",
+    "date": "2025-10-15",
+    "tags": ["introduction", "biomimicry", "solarpunk"],
+    "summary": "An introduction to the Root & Render tech studio and our mission to build biomimetic drones and sustainable robotics off‑grid.",
+    "content": "<p>Welcome to <strong>Root &amp; Render</strong>, a biomimetic and solarpunk tech studio where we explore mathematics and science to build <em>butterfly drones</em>, swarm intelligence systems and sustainable bio‑robotics. Based at our off‑grid lab deep in the Canadian wilderness, we are inspired by nature&#39;s engineering to create devices that harmonize with the environment.</p>\n<p>This blog will document my learning journey through the mathematics, physics, biology and computer science needed to realise these ideas. You&#39;ll find posts on topics such as cellular automata, optimization algorithms, mechanical design, renewable energy and more. Along the way I&#39;ll share successes, failures and insights gathered from tinkering with prototypes, designing algorithms and studying natural systems.</p>\n<p>I hope you&#39;ll join me on this adventure as we connect theory to practice and see what we can learn from butterflies, bees and other creatures. Feel free to comment on posts, share your own experiences and reach out through our YouTube channel and Instagram profile.</p>"
+  },
+  {
+    "slug": "exploring-swarm-intelligence",
+    "title": "Exploring Swarm Intelligence: Lessons from Bees and Ants",
+    "date": "2025-10-14",
+    "tags": ["swarm intelligence", "algorithms", "biology"],
+    "summary": "A first look at swarm intelligence and how bees and ants inspire distributed algorithms.",
+    "content": "<p>Swarm intelligence is a fascinating field of study that draws inspiration from the collective behaviours of social insects like bees and ants. These creatures demonstrate how simple agents following basic rules can produce complex and adaptive group behaviour. Understanding these principles is key to designing distributed robotics systems and autonomous drones.</p>\n<p>Bees communicate via the famous <strong>waggle dance</strong> to share information about food sources, while ants lay down pheromone trails to mark efficient paths. These strategies can be translated into algorithms for path planning, resource allocation and task coordination. For example, <em>ant colony optimization</em> uses artificial pheromones to solve difficult optimization problems such as the travelling salesman.</p>\n<p>In future posts we will implement some of these algorithms in simulation and then translate them to code running on small microcontrollers. Ultimately, the goal is to create a flock of small drones that can collaborate to survey habitats, pollinate gardens or assist with search‑and‑rescue in remote areas.</p>"
+  }
+]
